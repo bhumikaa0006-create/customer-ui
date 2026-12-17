@@ -1,16 +1,90 @@
-# React + Vite
+# UI Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React landing-page concept for exploring prospective customer segments in a digital banking platform.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Prospective customer segmentation hero section
+- Horizontally scrollable customer audience cards
+- Audience category labels and card navigation controls
+- Remix Icons integration
+- Tailwind CSS 4 styling
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 8
+- Tailwind CSS 4
+- Remix Icon
+- ESLint
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 20 or newer
+- npm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+The optimized build is created in the `dist` directory.
+
+### Preview the Production Build
+
+```bash
+npm run preview
+```
+
+### Lint
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```text
+src/
+  components/
+    Section1/
+      Navbar.jsx
+      HeroText.jsx
+      LeftContent.jsx
+      RightCard.jsx
+      RightCardContent.jsx
+      RightContent.jsx
+      Page1Content.jsx
+      Section1.jsx
+      Arrow.jsx
+    Section2/
+      Section2.jsx
+  App.jsx
+  index.css
+  main.jsx
+```
+
+## Customization
+
+Customer cards are configured in `src/App.jsx`. Each card supports an image URL, a category label, and a background color.
+
+## License
+
+No license has been specified for this project.
